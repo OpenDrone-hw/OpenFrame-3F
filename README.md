@@ -105,7 +105,7 @@ flowchart TB
 |---|---|---|---|
 | anti-slip pad | pad | 1 |  |
 
-The released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev B (founder decision 2026-10-26): one pad for both frames, 15.5 x 93.1 x 2.0 mm, black silicone 50 Shore A, logo debossed 0.5 mm, 3M adhesive back, compression moulded. The export is 15.5 x 77.1 x 2.5 mm (Onshape part `RIDD`); the 3" will use the same 93.1 mm pad as the 5", so the 3" model and export are to be updated.
+The released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev C (founder decision 2026-12-02): one pad for both frames, 15.5 x 93.1 x 3.0 mm, cut from black silicone sheet, 30 to 40 Shore A, 3M adhesive back, no logo. Rev C replaces the compression-moulded rev B (2.0 mm, debossed logo). The export is 15.5 x 77.1 x 2.5 mm (Onshape part `RIDD`), so the model and export are to be updated to rev C.
 
 **3D printed TPU (preliminary)**
 
