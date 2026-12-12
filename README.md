@@ -126,6 +126,10 @@ Self-clinching nuts (304 stainless, 7 x M3-0 + 4 x M2-2.9) are pressed into the
 middle plate by the carbon supplier. The M3-0 nuts sit flush in a Ø6.7 x 1.55
 seat; the M2-2.9 nuts have no seat and their head stands 1.5 mm proud of the top face.
 
+## Printing the TPU parts
+
+STL per printed part in [`print/rev2.2/`](print/rev2.2/), from the released rev2.2 model. Print in TPU 95A.
+
 ## Hardware bag
 
 <img src="images/kit.png" width="860" alt="OpenFrame-3F hardware laid out, render: letters are frame and printed parts, numbers the hardware bag" />
