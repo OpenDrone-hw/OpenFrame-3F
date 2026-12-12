@@ -12,8 +12,7 @@ incutec OpenDrone line. The 3" and 5" frames are separate repositories:
 [![Status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenFrame-3F.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project)
 
 The CNC carbon parts, the CNC aluminium camera side plates and the bought
-hardware are final in rev2.2. The printed TPU parts are preliminary: they
-fit the DJI O4 Pro only and will change to fit more video systems. They are
+hardware are final in rev2.2. The printed TPU parts are preliminary. They are
 printed by Incutec in black and PCB green. The aluminium camera side plates
 are anodised Pantone 7549 C (gold).
 
