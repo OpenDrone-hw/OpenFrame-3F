@@ -1,0 +1,239 @@
+{
+ "files": [
+  {
+   "path": "step/Airtag-Antenna-Mount.step",
+   "sha256": "17b21961ca66f9188647696e9d2c35c280015031fc2bb353e19426d1757f8ab4"
+  },
+  {
+   "path": "step/Arm.step",
+   "sha256": "f2a76304487836839e8553b59727dbee8c93280ce2e1f1278b58472aecafc9b8"
+  },
+  {
+   "path": "step/Base-Bot.step",
+   "sha256": "8ee755045a288b032b54c023c0e5160cdf83b4416cd31f368b0fceaec4624c27"
+  },
+  {
+   "path": "step/Base-Top.step",
+   "sha256": "fd3dfcc0a16f7cca5c03bce67e9a8d0d6181b706f93123cf939e5589534d8389"
+  },
+  {
+   "path": "step/BigBoot.step",
+   "sha256": "965fe59ed9e00183ff98c138cff801bd92c1994f3e3a4c293be44ef9b2c5a135"
+  },
+  {
+   "path": "step/Bumpr.step",
+   "sha256": "b6cef196cf261567d8fd5ab9f57ceb2bc06f2f1d6003766ce0ee8d689378866f"
+  },
+  {
+   "path": "step/Cam-Mount-L.step",
+   "sha256": "014a5175a215001ca04a9c4bb3fb1e7473e4a3cd215eb46e1d486092a04250e2"
+  },
+  {
+   "path": "step/Cam-Mount-R.step",
+   "sha256": "e72b00178e2a08a75a0a9b8f011f3da9413cac5a1e1e5f6bc5831b0ace559519"
+  },
+  {
+   "path": "step/Cross.step",
+   "sha256": "8196ecffc2160e60757f9876751dd1e251cbaa484f1103eace5c8d50dfd5c7c6"
+  },
+  {
+   "path": "step/Receiver-Antenna-Mount.step",
+   "sha256": "3d738ebb354646e8871a9fcfd8eb27851942e428e1a0c0efc96a9a4ea94d64b4"
+  },
+  {
+   "path": "step/Standoff-M3-F-F-20-OD5.step",
+   "sha256": "33eae600fa0a5d64255b989dcd996b1b6deb93e33eb51f1ab561445b0f10af53"
+  },
+  {
+   "path": "step/Standoff-L.step",
+   "sha256": "f5e0aff66f6d033b30fa7f14af445ed2e31d0ec3c02b526ac9406565882e48c0"
+  },
+  {
+   "path": "step/Standoff-R.step",
+   "sha256": "93272923a9925c0ed6a3489a88a924d8dc3e7f424554117bdc91eaeb86fbecf6"
+  },
+  {
+   "path": "step/Top.step",
+   "sha256": "b8d1ddabca550b653ab99b88a91b36eebc62d382cdfcda852e2654a381fbe853"
+  },
+  {
+   "path": "step/TopBumpr.step",
+   "sha256": "ce92573022a28688d720e8c18ce598139f9460232c8d244b7323435592e4d5b5"
+  },
+  {
+   "path": "step/VTX-Mount-double.step",
+   "sha256": "d00765bbc7b1b0032e2f589a06ff9483162d45ac884d3268bd604e96b7342b70"
+  },
+  {
+   "path": "step/VTX-Mount-single.step",
+   "sha256": "cdf93a55bdad8d52ce2bcdc5ec6c5be753aa2f7a46e782cdd6245ca667c81356"
+  },
+  {
+   "path": "step/anti-slip-pad.step",
+   "sha256": "9f86e7b67c0a5799b58a27303dd6de0aaf508e1f18d65a3503fd21d990dc273e"
+  },
+  {
+   "path": "step/bootFL.step",
+   "sha256": "95d7999bcc03cc43813b075693ff96515c321404855544e24621258e8d89d168"
+  },
+  {
+   "path": "step/bootFR.step",
+   "sha256": "eba597c9f8bad3724ee90f2f889082231e17dba7b019cd67fa7a89cb3d99e625"
+  },
+  {
+   "path": "step/bootRL.step",
+   "sha256": "aa55f07cd66627310e0de94e1d6f778c3a1ef085424725c3428e1a9c3815a3b6"
+  },
+  {
+   "path": "step/bootRR.step",
+   "sha256": "0e5f29b5112f3bf85f140786e8d988b8f12b80b122674a050b74a1289e565b0c"
+  },
+  {
+   "path": "step/single-antenna-adapter.step",
+   "sha256": "dd270db05220da6e7f8f134d96e6a77af3cb706ddf94fd248aae47018e76392f"
+  },
+  {
+   "path": "step/xt30Mount.step",
+   "sha256": "58033f3f5d5961916390d8e94760c3f52509b23420c74465fd9493ac82faaa2e"
+  }
+ ],
+ "document": {
+  "id": "78e093d02798373a79bc68d0",
+  "name": "OpenDrone-V2"
+ },
+ "workspace": {
+  "id": "3c35b2d4de2c7d8bc149b740",
+  "name": "reviewer units 3in"
+ },
+ "version": {
+  "id": "9c48d04c366c9337691e7d5e",
+  "name": "OpenFrame-3F rev2.3",
+  "created": "2026-12-12",
+  "label": "rev2.3"
+ },
+ "parts": [
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Airtag-Antenna-Mount",
+   "path": "step/Airtag-Antenna-Mount.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Arm",
+   "path": "step/Arm.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Base-Bot",
+   "path": "step/Base-Bot.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Base-Top",
+   "path": "step/Base-Top.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "BigBoot",
+   "path": "step/BigBoot.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Bumpr",
+   "path": "step/Bumpr.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Cam-Mount-L",
+   "path": "step/Cam-Mount-L.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Cam-Mount-R",
+   "path": "step/Cam-Mount-R.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Cross",
+   "path": "step/Cross.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Receiver-Antenna-Mount",
+   "path": "step/Receiver-Antenna-Mount.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Standoff M3 F-F 20 OD5",
+   "path": "step/Standoff-M3-F-F-20-OD5.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Standoff-L",
+   "path": "step/Standoff-L.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Standoff-R",
+   "path": "step/Standoff-R.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "Top",
+   "path": "step/Top.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "TopBumpr",
+   "path": "step/TopBumpr.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "VTX-Mount-double",
+   "path": "step/VTX-Mount-double.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "VTX-Mount-single",
+   "path": "step/VTX-Mount-single.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "anti-slip pad",
+   "path": "step/anti-slip-pad.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "bootFL",
+   "path": "step/bootFL.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "bootFR",
+   "path": "step/bootFR.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "bootRL",
+   "path": "step/bootRL.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "bootRR",
+   "path": "step/bootRR.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "single antenna adapter",
+   "path": "step/single-antenna-adapter.step"
+  },
+  {
+   "partStudio": "706f33d195388d882b65aa32",
+   "name": "xt30Mount",
+   "path": "step/xt30Mount.step"
+  }
+ ],
+ "exported_at": "2026-12-12",
+ "tool": "onshape_release.py manifest format; exported through the browser session (Onshape API quota spent)",
+ "note": "Parts of the frame Part Studio as printed for the reviewer kits. The CNC carbon, CNC aluminium and bought parts are geometrically identical to rev2.2; only TPU parts changed. No drawing: the CNC parts are unchanged, their drawing is releases/rev2.2/drawings."
+}
