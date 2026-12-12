@@ -7,7 +7,7 @@ for every count below unless a row says otherwise.
 
 ```mermaid
 flowchart LR
-  R1["rev1<br/>2026-07-05<br/>first CNC samples"] --> R2["rev2<br/>2026-10-20<br/>handoff rev F"] --> R3["rev2.1<br/>2026-10-21<br/>handoff rev G"] --> R4["rev2.2<br/>2026-10-24<br/>final CNC and hardware"]
+  R1["rev1<br/>2026-07-05<br/>first CNC samples"] --> R2["rev2<br/>2026-10-20<br/>handoff rev F"] --> R3["rev2.1<br/>2026-10-21<br/>handoff rev G"] --> R4["rev2.2<br/>2026-10-24<br/>final CNC and hardware"] --> R5["rev2.3<br/>2026-12-12<br/>TPU as printed"]
 ```
 
 | Rev | Onshape version | Microversion | State of | Used for |
@@ -16,8 +16,23 @@ flowchart LR
 | rev2 | `OpenFrame-3F rev2` | `10c00d2f68e6027651b1b59e` | 2026-10-20 | handoff package rev F |
 | rev2.1 | `OpenFrame-3F rev3` | `4a06467185d3153716c3c5bf` | 2026-10-21 (version made 2026-10-24) | handoff package rev G, quoted for the first production frame batch (not ordered on 2026-10-24). Not exported: rev2.2 supersedes it |
 | rev2.2 | `standardised and fixed` (branch `3in-fixes`) | `09d82dba2e04b77705035058` | 2026-10-24 10:50 UTC | final CNC carbon, CNC aluminium and bought hardware. [`releases/rev2.2/`](releases/rev2.2) |
+| rev2.3 | `OpenFrame-3F rev2.3` (branch `reviewer units 3in`) | not recorded (browser export) | 2026-12-12 | TPU parts as printed for the reviewer kits. [`releases/rev2.3/`](releases/rev2.3) |
 
 rev1 is the only revision produced so far. rev2.x is the next production: rev2 (handoff package rev F), rev2.1 (handoff package rev G; its Onshape version is named `OpenFrame-3F rev3`) and rev2.2, the final CNC parts and hardware. The 5" uses the same numbers, so a frame set has one revision.
+
+## rev2.3
+
+The TPU parts as printed for the reviewer kits (founder, 2026-12-12). Onshape
+version `OpenFrame-3F rev2.3` of the branch `reviewer units 3in`, exported through the
+browser. Geometry compared with rev2.2 (STEP, 2026-12-12): every CNC carbon,
+CNC aluminium and bought part is unchanged.
+
+| Change from rev2.2 | Detail |
+|---|---|
+| Cam-Mount-L/R | lip along one edge, two slots; volume 1.77 to 1.67 cm3 |
+| Bumpr | small change; volume 5.66 to 5.60 cm3 |
+| VTX-Mount | replaced by VTX-Mount-double and VTX-Mount-single |
+| New TPU parts | BigBoot, TopBumpr, Receiver/Antenna-Mount, single antenna adapter |
 
 ## rev2.2
 

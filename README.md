@@ -38,7 +38,8 @@ flowchart LR
   R0["rev1<br/>2026-07-05<br/>first CNC samples, the only produced revision"] --> R1
   R1["rev2<br/>2026-10-20<br/>handoff package rev F"] --> R2
   R2["rev2.1<br/>2026-10-21<br/>handoff package rev G, not exported"] --> R3
-  R3["rev2.2<br/>2026-10-24<br/>final CNC parts and hardware, next production"]
+  R3["rev2.2<br/>2026-10-24<br/>final CNC parts and hardware, next production"] --> R4
+  R4["rev2.3<br/>2026-12-12<br/>TPU parts as printed for the reviewer kits"]
 ```
 
 | Rev | Date | Used for | Files |
@@ -47,6 +48,7 @@ flowchart LR
 | rev2 | 2026-10-20 | handoff package rev F | [`releases/rev2`](releases/rev2) |
 | rev2.1 | 2026-10-21 | handoff package rev G, not exported | named Onshape version only |
 | rev2.2 | 2026-10-24 | final CNC parts and hardware, next production | [`releases/rev2.2`](releases/rev2.2) |
+| rev2.3 | 2026-12-12 | TPU parts as printed for the reviewer kits; CNC and bought parts unchanged | [`releases/rev2.3`](releases/rev2.3) |
 
 Every revision is a named version in the Onshape document OpenDrone-V2, exported
 once to `releases/<rev>/` (STEP per part, drawing PDF, `manifest.json` with
@@ -128,7 +130,7 @@ seat; the M2-2.9 nuts have no seat and their head stands 1.5 mm proud of the top
 
 ## Printing the TPU parts
 
-STL per printed part in [`print/rev2.2/`](print/rev2.2/), from the released rev2.2 model. Print in TPU 95A.
+STL per printed part in [`print/rev2.3/`](print/rev2.3/), from the rev2.3 model, plus a Bambu Studio plate for the A1 mini with the kit set. Print in TPU 95A.
 
 ## Hardware bag
 
