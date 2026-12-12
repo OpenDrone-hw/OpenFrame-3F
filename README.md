@@ -144,7 +144,7 @@ The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 | `FAS-M3X6-BH-NP` | ISO 7380-1 M3x6 | yes | 14 | 16 | camera side plates, standoff ends, XT30 mount |
 | `FAS-M3X8-BH` | ISO 7380-1 M3x8 | no | 4 | 6 | AirTag/antenna mount, bumper option |
 | `FAS-M3X8-CSK` | ISO 10642 M3x8 | no | 2 | 4 | front standoff bottoms |
-| `FAS-M2X18-SHCS` | ISO 4762 M2x18 | no | 4 | 6 | stack |
+| `FAS-M2X20-SHCS` | ISO 4762 M2x20 | no | 4 | 6 | stack |
 | `FAS-M2X10-BH` | M2x10 button head | no | 2 | 4 | camera pivots |
 | `FAS-M2X5-CSK` | ISO 10642 M2x5 | no | 4 | 6 | air unit |
 | `FAS-NUT-M2-NYL` | ISO 10511 thin nylon lock nut M2 |  | 4 | 6 | stack |
@@ -181,7 +181,7 @@ revision (see [`CHANGELOG.md`](CHANGELOG.md)).
 |---|---|
 | Screws into nuts | open. The check of 2026-10-24 (M3x10 flush with the insert top, 1.35 mm under the ESC) used the provisional 2.4 mm insert model, not the M3-0 nut (2.26 mm long). See "Open after rev2.2" in [`CHANGELOG.md`](CHANGELOG.md) |
 | Side plate screws | 3.5 to 4.5 mm of thread |
-| Stack | M2x18 with a thin nylon lock nut: 2.5 mm in the nut before the grommets are compressed; the grommets compress when tightened, so the tip reaches through the nylon ring |
+| Stack | M2x20 with a thin nylon lock nut (founder 2026-12-12; the model still has M2x18) |
 | Duplicates | none (the bumper M3x6 / M3x8 pair is the deliberate option) |
 
 ## Key dimensions
