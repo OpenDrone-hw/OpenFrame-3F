@@ -1,9 +1,6 @@
 # OpenFrame-3F
 
-The 3" OpenFrame: a CNC carbon fibre freestyle FPV frame in the
-incutec OpenDrone line. The 3" and 5" frames are separate repositories:
-[OpenFrame-3F](https://github.com/OpenDrone-hw/OpenFrame-3F) and
-[OpenFrame-5F](https://github.com/OpenDrone-hw/OpenFrame-5F).
+OpenDrone’s 3" carbon fibre frame for freestyle flying. [See the 5" frame](https://github.com/OpenDrone-hw/OpenFrame-5F).
 
 | Assembled | Exploded |
 |:---:|:---:|
@@ -11,10 +8,10 @@ incutec OpenDrone line. The 3" and 5" frames are separate repositories:
 
 [![Status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenFrame-3F.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project)
 
-The CNC carbon parts, the CNC aluminium camera side plates and the bought
-hardware are final in rev2.2. The printed TPU parts are
-printed by Incutec in black and PCB green. The aluminium camera side plates
-are anodised Pantone 7549 C (gold).
+[CNC parts](releases/rev2.2/step/) · [TPU prints](print/rev2.3/) · [A1 mini plate](print/rev2.3/OpenFrame-3F-rev2.3-TPU-A1mini.3mf)
+
+The aluminium camera side plates are anodised gold (Pantone 7549 C).
+Incutec prints the TPU parts in black and PCB green.
 
 ## At a glance
 
@@ -32,32 +29,21 @@ are anodised Pantone 7549 C (gold).
 
 ## Revisions
 
-```mermaid
-flowchart LR
-  R0["rev1<br/>2026-07-05<br/>first CNC samples, the only produced revision"] --> R1
-  R1["rev2<br/>2026-10-20<br/>handoff package rev F"] --> R2
-  R2["rev2.1<br/>2026-10-21<br/>handoff package rev G, not exported"] --> R3
-  R3["rev2.2<br/>2026-10-24<br/>final CNC parts and hardware"] --> R4
-  R4["rev2.3<br/>2026-12-12<br/>TPU parts as printed for the reviewer kits"]
-```
-
 | Rev | Date | Used for | Files |
 |---|---|---|---|
-| rev1 | 2026-07-05 | first CNC samples, the only produced revision | [`releases/rev1`](releases/rev1) |
+| rev1 | 2026-07-05 | first CNC samples | [`releases/rev1`](releases/rev1) |
 | rev2 | 2026-10-20 | handoff package rev F | [`releases/rev2`](releases/rev2) |
 | rev2.1 | 2026-10-21 | handoff package rev G, not exported | named Onshape version only |
-| rev2.2 | 2026-10-24 | final CNC parts and hardware | [`releases/rev2.2`](releases/rev2.2) |
-| rev2.3 | 2026-12-12 | TPU parts as printed for the reviewer kits; CNC and bought parts unchanged | [`releases/rev2.3`](releases/rev2.3) |
+| rev2.2 | 2026-10-24 | machined parts and hardware | [`releases/rev2.2`](releases/rev2.2) |
+| rev2.3 | 2026-12-12 | TPU parts for the reviewer kits | [`releases/rev2.3`](releases/rev2.3) |
 
-Every revision is a named version in the Onshape document OpenDrone-V2, exported
-once to `releases/<rev>/` (STEP per part, drawing PDF, `manifest.json` with
-SHA-256 per file) and never edited. rev2.2 is the Onshape version
-`standardised and fixed` of the branch `3in-fixes`. Changes per revision:
-[`CHANGELOG.md`](CHANGELOG.md).
+Use the [rev2.2 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/dd9b3795b948f799ff588934/e/706f33d195388d882b65aa32) for machined parts and the [rev2.3 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/9c48d04c366c9337691e7d5e/e/706f33d195388d882b65aa32) for the reviewer kit prints. The CNC parts are unchanged between the two versions.
+
+See the [changelog](CHANGELOG.md) for design changes. Each export folder includes a manifest with the source version and file checksums.
 
 | | |
 |---|---|
-| Source | [Onshape document OpenDrone-V2](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/w/0fcddf153f58a0417231386c) |
+| Design workspace | [OpenDrone-V2, 3"](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/w/0fcddf153f58a0417231386c) |
 | Link file | [`cad/onshape.json`](cad/onshape.json): document, workspace, element and part ids |
 | Bill of materials | [`bom.csv`](bom.csv): every part and every piece of hardware in a set, counted from the assembly |
 | Standard | Incutec mechanical repository template |
@@ -100,13 +86,9 @@ flowchart TB
 |---|---|---|---|
 | Standoff M3 F-F 20 OD5 | standoff | 4 |  |
 
-**Moulded**
+**Anti-slip pad**
 
-| Part | Type | Qty | Thickness |
-|---|---|---|---|
-| anti-slip pad | pad | 1 |  |
-
-The released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev C (founder decision 2026-12-02, 3" length 2026-12-12): 15.5 x 73.1 x 3.0 mm, cut from black silicone sheet, 30 to 40 Shore A, 3M adhesive back, no logo; the 3" pad is 15.5 x 73.1 mm, the 5" pad 15.5 x 93.1 mm. Rev C replaces the compression-moulded rev B (2.0 mm, debossed logo). The export is 15.5 x 77.1 x 2.5 mm (Onshape part `RIDD`).
+Use a 73.1 × 15.5 × 3.0 mm strip of black silicone, 30–40 Shore A, with 3M adhesive backing (rev C). The [rev2.2 pad](releases/rev2.2/step/anti-slip-pad.step) measures 77.1 × 15.5 × 2.5 mm.
 
 **3D printed TPU**
 
@@ -133,11 +115,13 @@ STL per printed part in [`print/rev2.3/`](print/rev2.3/), from the rev2.3 model,
 
 ## Hardware bag
 
+See the [stack screws and spacers](https://github.com/OpenDrone-hw/OpenFrame-3F/issues/27) and [fastener specifications](https://github.com/OpenDrone-hw/OpenFrame-3F/issues/28) for the differences between the prototype and production kits.
+
 <img src="images/kit.png" width="860" alt="OpenFrame-3F hardware laid out, render: letters are frame and printed parts, numbers the hardware bag" />
 
-One bag per frame: every screw and nut kind of the frame plus 2 spares
+The kit list includes two spares of each screw and lock nut
 (49 screws in 7 kinds). Every screw is black-oxide alloy steel, class 12.9.
-The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
+Use an M3×6 without the bumper or an M3×8 with it.
 
 | IPN | Item | Nylon patch | In the frame | In the bag | Where |
 |---|---|---|---|---|---|
@@ -153,7 +137,7 @@ The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 | `GRM-M2-SIL50` | silicone grommet M2 |  | 8 | 8 | stack |
 | `FRM-SO-3-20` | standoff M3 F-F 20 mm OD 5, aluminium |  | 4 | 4 |  |
 
-Motor screws (16 x M2x6) and prop screws (8 of the 10 M2x10 in the assembly) ship with the motors and props and are not frame hardware.
+The assembly also shows motor and prop screws. These belong to the motor kit. Only the two M2×10 camera pivot screws in the table are frame hardware of that size.
 
 Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind `hardware`):
 
@@ -172,22 +156,20 @@ Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind 
 | Grommet M2 |  | M2 | 8 |
 | Washer M3 |  | M3 | 5 |
 
-## Checks on rev2.2
+## Fastener fit
 
-Run on the STEP export of rev2.2 on 2026-10-24: thread engagement and clearance
-for every screw, and a geometry comparison of every CNC part with the previous
-revision (see [`CHANGELOG.md`](CHANGELOG.md)).
+The STEP export and kit list differ at the stack screws.
 
 | Check | Result |
 |---|---|
-| Screws into nuts | open. The check of 2026-10-24 (M3x10 flush with the insert top, 1.35 mm under the ESC) used the provisional 2.4 mm insert model, not the M3-0 nut (2.26 mm long). See "Open after rev2.2" in [`CHANGELOG.md`](CHANGELOG.md) |
+| Screws into nuts | An M3×10 passes through 9.0 mm of carbon (2.5 + 4.0 + 2.5). Its tip sits 1.0 mm minus the washer thickness above the top face. With a 0.5 mm washer it projects 0.5 mm. Check ESC clearance with the washer fitted. |
 | Side plate screws | 3.5 to 4.5 mm of thread |
 | Stack | M2x20 with a thin nylon lock nut (the model has M2x18) |
 | Duplicates | none (the bumper M3x6 / M3x8 pair is the deliberate option) |
 
 ## Key dimensions
 
-From the drawing in Onshape and the rev2.2 frame parts specification (handoff package rev2.2, sent to the suppliers 2026-10-25). Where they differ, the specification governs.
+These dimensions follow the rev2.2 machining specification. The [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf) shows the earlier hole tolerances.
 
 | | |
 |---|---|
