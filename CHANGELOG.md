@@ -7,7 +7,7 @@ Each export directory includes the source version and SHA-256 checksums in `mani
 | rev1 | `OpenFrame-3F rev1` | `f877e85425d535f6c880527f` | 2026-07-05 17:17 UTC | the first CNC sample frames, cut from these files |
 | rev2 | `OpenFrame-3F rev2` | `10c00d2f68e6027651b1b59e` | 2026-10-20 | handoff package rev F |
 | rev2.1 | `OpenFrame-3F rev3` | `4a06467185d3153716c3c5bf` | 2026-10-21 (version made 2026-10-24) | handoff package rev G, superseded by rev2.2 before export |
-| rev2.2 | [OpenFrame-3F rev2.2](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/dd9b3795b948f799ff588934/e/706f33d195388d882b65aa32) (`3in-fixes`) | `d3a1ba9f07ca7f5779171cfa` | 2026-10-24 | [machined parts and hardware](releases/rev2.2/) |
+| rev2.2 | [OpenFrame-3F rev2.2](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/dd9b3795b948f799ff588934/e/706f33d195388d882b65aa32) (`3in-fixes`) | `d3a1ba9f07ca7f5779171cfa` | 2026-10-24 | [machined parts](releases/rev2.2/) |
 | rev2.3 | [OpenFrame-3F rev2.3](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/9c48d04c366c9337691e7d5e/e/706f33d195388d882b65aa32) (`reviewer units 3in`) | Not recorded | 2026-12-12 | [TPU for reviewer kits](releases/rev2.3/) |
 
 ## rev2.3
@@ -26,16 +26,18 @@ CNC aluminium and bought part is unchanged.
 
 ## rev2.2
 
-The release manifest identifies the 24 October export used for the machined parts.
+The [release manifest](releases/rev2.2/manifest.json) identifies the 24 October export used for the machined parts.
 It replaces the earlier export of the middle plate, both camera side plates and
-the drawing. The comparison below is with rev2.1 (package rev G).
+the drawing. The rev2.2 camera mount was designed for the DJI O4 Pro.
+The fastener checks describe the October model. See the [hardware bag](README.md#hardware-bag) for kit sizes.
+The comparison below is with rev2.1 (package rev G).
 
 | Change from rev2.1 | Detail |
 |---|---|
 | Top plate | holes added for future GPS mounts (GPS cut-out 13.1 x 7.0 mm in the rev2.2 specification) |
 | Camera side plates (Standoff-L/R) | one M3 tap hole 1 mm shallower: the wall was too thin |
-| Arm and cross screws | ISO 7380-1 M3x10 on an M3 washer. Checked on 2026-10-24 against the provisional 2.4 mm insert model: the tip ended flush with the top of the insert and 1.35 mm under the ESC; an M3x12 would reach 2 mm past the insert and touch the ESC parts. Re-check against the M3-0 nut is open (below) |
-| Stack | ISO 4762 M2x18 with an ISO 10511 thin nylon lock nut on top (was a button head M2x22 and a plain hex nut). Uncompressed, the M2x18 tip ends 0.3 mm below the top of the nut; the rubber grommets compress when the stack is tightened, so the length stays (founder) |
+| Arm and cross screws | ISO 7380-1 M3x10 on an M3 washer. Checked on 2026-10-24 against the provisional 2.4 mm insert model: the tip ended flush with the top of the insert and 1.35 mm under the ESC; an M3x12 would reach 2 mm past the insert and touch the ESC parts. The washer thickness was unconfirmed, so this check does not establish M3-0 nut clearance |
+| Stack | ISO 4762 M2x18 with an ISO 10511 thin nylon lock nut on top (was a button head M2x22 and a plain hex nut). Uncompressed, the M2x18 tip ends 0.3 mm below the top of the nut; the rubber grommets compress when the stack is tightened, so the model retained this length |
 | Countersunk screws | ISO 10642 M3x8 into the front standoffs |
 | Bumper | the two rear bottom side plate holes take an M3x6 without the bumper and an M3x8 with it; both are modelled and both ship |
 | M3 inserts | 7 placed (rev2.1 placed 6 of the 7 holes) |
@@ -55,9 +57,17 @@ Dimensions in the rev2.2 machining specification
 | Bolt holes Ø3 | Ø3.00 to 3.10 (+0.10/0), as tight as possible for a standard bolt, never below the bolt diameter (was +0.03/0) |
 | Cross and arms | press fit, no visible play; production fit agreed on the samples |
 
-The rev2.2 CAD uses a provisional M3 insert. With an M3×10 through the 9.0 mm stack, a 1.0 mm washer brings the screw tip flush with the middle plate. The earlier 1.35 mm ESC clearance applies only to the provisional model.
+Open after rev2.2:
 
-The [kit specifications](README.md#hardware-bag) give the stack hardware and the [key dimensions](README.md#key-dimensions) give the hole tolerances. The pad in the export predates rev C.
+| Item | State |
+|---|---|
+| Washer M3 | material and size not specified (A2 stainless in the model). Its thickness in the Onshape Part Studio `Washer` is not confirmed: Extrude 1 is 1 mm and Extrude 2 adds 0.5 mm, the resulting thickness was not measured |
+| Screw tips into the M3-0 nut | re-check. Stack from the handoff STEP: bottom plate 2.5 + arm or cross 4.0 + middle plate 2.5 = 9.0 mm. An M3x10 with a washer of thickness t ends (1.0 - t) mm above the top face: flush for t = 1.0, 0.5 mm proud for t = 0.5, 0.5 mm below for t = 1.5. The M3-0 nut is 2.26 mm long (head 1.5, shank 0.76 max), ends 0.19 mm above the plate underside, head 0.05 mm proud to 0.20 mm below the top face. The Onshape model still has the provisional insert, so the 1.35 mm ESC clearance is not re-derived |
+| Onshape model | Part Studio `Insert M3 (provisional)` is not yet replaced by the M3-0 and M2-2.9 nuts (M2 head 1.5 mm proud: check the stack height and the M2x18 tip against the lock nut) |
+| Anti-slip pad | the released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev C (founder decision 2026-12-02, 3" length 2026-12-12): 15.5 x 73.1 x 3.0 mm, cut from black silicone sheet, 30 to 40 Shore A, 3M adhesive back, no logo; the 3" pad is 15.5 x 73.1 mm, the 5" pad 15.5 x 93.1 mm. Rev C replaces the compression-moulded rev B (2.0 mm, debossed logo). The export is 15.5 x 77.1 x 2.5 mm (Onshape part `RIDD`), so the model and export are to be updated to rev C. |
+| Drawing in Onshape | gives H8 holes and the old cross/arm tolerance; the rev2.2 specification gives +0.10/0 and the press fit |
+| Counterbore for M2 heads | Ø4.1 on the rev G drawing, about Ø4.3 proposed |
+| Insert | The model uses provisional PEM KFS2-M3 values. The specified M3-0 nut is 2.26 mm long, with a 1.5 mm head and 0.76 mm maximum shank. |
 
 ## rev2.1
 

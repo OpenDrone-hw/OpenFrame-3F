@@ -34,25 +34,24 @@ Incutec prints the TPU parts in black and PCB green.
 | rev1 | 2026-07-05 | first CNC samples | [`releases/rev1`](releases/rev1) |
 | rev2 | 2026-10-20 | handoff package rev F | [`releases/rev2`](releases/rev2) |
 | rev2.1 | 2026-10-21 | handoff package rev G, not exported | named Onshape version only |
-| rev2.2 | 2026-10-24 | machined parts and hardware | [`releases/rev2.2`](releases/rev2.2) |
+| rev2.2 | 2026-10-24 | machined parts | [`releases/rev2.2`](releases/rev2.2) |
 | rev2.3 | 2026-12-12 | TPU parts for the reviewer kits | [`releases/rev2.3`](releases/rev2.3) |
 
-Use the [rev2.2 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/dd9b3795b948f799ff588934/e/706f33d195388d882b65aa32) for machined parts and the [rev2.3 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/9c48d04c366c9337691e7d5e/e/706f33d195388d882b65aa32) for the reviewer kit prints. The CNC parts are unchanged between the two versions.
+Use the [rev2.2 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/dd9b3795b948f799ff588934/e/706f33d195388d882b65aa32) for machined parts and the [rev2.3 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/9c48d04c366c9337691e7d5e/e/706f33d195388d882b65aa32) for the reviewer kit prints.
 
 See the [changelog](CHANGELOG.md) for design changes. Each export folder includes a manifest with the source version and file checksums.
 
 | | |
 |---|---|
-| Design workspace | [OpenDrone-V2, 3"](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/w/0fcddf153f58a0417231386c) |
+| Editable workspace | [OpenDrone-V2, 3"](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/w/0fcddf153f58a0417231386c) |
 | Link file | [`cad/onshape.json`](cad/onshape.json): document, workspace, element and part ids |
-| Bill of materials | [`bom.csv`](bom.csv): every part and every piece of hardware in a set, counted from the assembly |
+| Bill of materials | [`bom.csv`](bom.csv): assembly counts and kit sizes |
 | Standard | Incutec mechanical repository template |
 
 ## What is in a set
 
-From [`bom.csv`](bom.csv) (rev2.2). Materials are as set in the Onshape
-model and blank where the model sets none (printed parts are marked PLA in the
-model and printed in TPU); the process column is not from the model.
+These tables follow the rev2.2 assembly. For the reviewer builds, use the
+[rev2.3 prints](#printing-the-tpu-parts). The printed parts use TPU even where the model says PLA.
 
 ```mermaid
 flowchart TB
@@ -111,19 +110,19 @@ seat; the M2-2.9 nuts have no seat and their head stands 1.5 mm proud of the top
 
 ## Printing the TPU parts
 
-Print the [rev2.3 set](print/rev2.3/) in TPU 95A. The folder includes individual STLs and a plate for the A1 mini. Both frames share the VTX mounts. Use the camera inserts for the 3″ frame.
+The [A1 mini plate](print/rev2.3/OpenFrame-3F-rev2.3-TPU-A1mini.3mf) holds 10 parts for one reviewer kit, including the double VTX mount.
+Print in TPU 95A. The [individual STLs](print/rev2.3/) include a single VTX mount as an alternative.
+The camera and VTX mounts fit both frames.
 
 ## Hardware bag
 
 See the [stack screws and spacers](https://github.com/OpenDrone-hw/OpenFrame-3F/issues/27) and [fastener specifications](https://github.com/OpenDrone-hw/OpenFrame-3F/issues/28) for the differences between the prototype and production kits.
 
-<img src="images/kit.png" width="860" alt="OpenFrame-3F hardware laid out, render: letters are frame and printed parts, numbers the fasteners and spacers" />
-
-The reference build allows two spares of each screw and lock nut
+One bag per frame: every screw and nut kind of the frame plus 2 spares
 (49 screws in 7 kinds). Every screw is black-oxide alloy steel, class 12.9.
-Use an M3×6 without the bumper or an M3×8 with it.
+The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 
-| IPN | Item | Nylon patch | Fitted | With spares | Where |
+| IPN | Item | Nylon patch | In the frame | In the bag | Where |
 |---|---|---|---|---|---|
 | `FAS-M3X10-BH-NP` | ISO 7380-1 M3x10 | yes | 5 | 7 | arms + cross, on a washer |
 | `FAS-M3X6-BH-NP` | ISO 7380-1 M3x6 | yes | 14 | 16 | camera side plates, standoff ends, XT30 mount |
@@ -137,7 +136,7 @@ Use an M3×6 without the bumper or an M3×8 with it.
 | `GRM-M2-SIL50` | silicone grommet M2 |  | 8 | 8 | stack |
 | `FRM-SO-3-20` | standoff M3 F-F 20 mm OD 5, aluminium |  | 4 | 4 |  |
 
-The assembly also shows motor and prop screws. These belong to the motor kit. Only the two M2×10 camera pivot screws in the table are frame hardware of that size.
+Motor screws (16 x M2x6) and prop screws (8 of the 10 M2x10 in the assembly) ship with the motors and props and are not frame hardware.
 
 Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind `hardware`):
 
@@ -156,20 +155,21 @@ Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind 
 | Grommet M2 |  | M2 | 8 |
 | Washer M3 |  | M3 | 5 |
 
-## Fastener fit
+## Checks on rev2.2
 
-The STEP export shows shorter stack screws.
+The October [fit checks](CHANGELOG.md#rev22) refer to the rev2.2 model.
 
 | Check | Result |
 |---|---|
-| Screws into nuts | An M3×10 passes through 9.0 mm of carbon (2.5 + 4.0 + 2.5). Its tip sits 1.0 mm minus the washer thickness above the top face. With a 0.5 mm washer it projects 0.5 mm. Check ESC clearance with the washer fitted. |
+| Screws into nuts | open. The check of 2026-10-24 (M3x10 flush with the insert top, 1.35 mm under the ESC) used the provisional 2.4 mm insert model, not the M3-0 nut (2.26 mm long). See "Open after rev2.2" in [`CHANGELOG.md`](CHANGELOG.md) |
 | Side plate screws | 3.5 to 4.5 mm of thread |
 | Stack | M2x20 with a thin nylon lock nut (the model has M2x18) |
 | Duplicates | none (the bumper M3x6 / M3x8 pair is the deliberate option) |
 
 ## Key dimensions
 
-These dimensions follow the rev2.2 machining specification. The [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf) shows the earlier hole tolerances.
+These dimensions follow the rev2.2 machining specification. The [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf) shows earlier hole tolerances and camera plate drill depths.
+Use the [left](releases/rev2.2/step/Standoff-L.step) and [right](releases/rev2.2/step/Standoff-R.step) STEP files. The M3 tap drill depths are 4.61 and 5.0 mm at the top and 5.0 mm at the bottom.
 
 | | |
 |---|---|
