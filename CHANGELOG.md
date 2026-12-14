@@ -20,6 +20,18 @@ flowchart LR
 
 rev1 is the only revision produced so far. rev2.x is the next production: rev2 (handoff package rev F), rev2.1 (handoff package rev G; its Onshape version is named `OpenFrame-3F rev3`) and rev2.2, the final CNC parts and hardware. The 5" uses the same numbers, so a frame set has one revision.
 
+## rev2.2 kit hardware, 2026-12-14
+
+The production hardware kit changes from the rev2.2 list below; the Onshape
+model and `releases/rev2.2/` are unchanged and still show M3x10 on a washer and
+M2x18. [`bom.csv`](bom.csv) and the README give the kit sizes.
+
+| Change from rev2.2 | Detail |
+|---|---|
+| Arm and cross screws | ISO 7380-1 M3x9 without a washer (was M3x10 on an M3 washer). Washer dropped and M3x9 chosen in the hardware RFQ of 2026-11-10; Stan decided on 2026-12-14 to keep M3x9 although 9 mm is a non-standard length. Bottom plate 2.5 + arm or cross 4.0 + middle plate 2.5 = 9.0 mm, so the nominal tip ends at the top face of the middle plate |
+| Stack | ISO 4762 M2x20 with the thin nylon lock nut (was M2x18), founder 2026-12-12: the FC and ESC sat too close at the USB port |
+| Grommets | not in the frame hardware bag: they ship with the boards |
+
 ## rev2.3
 
 The TPU parts as printed for the reviewer kits (founder, 2026-12-12). Onshape
@@ -76,9 +88,7 @@ Open after rev2.2:
 
 | Item | State |
 |---|---|
-| Washer M3 | material and size not specified (A2 stainless in the model). Its thickness in the Onshape Part Studio `Washer` is not confirmed: Extrude 1 is 1 mm and Extrude 2 adds 0.5 mm, the resulting thickness was not measured |
-| Screw tips into the M3-0 nut | re-check. Stack from the handoff STEP: bottom plate 2.5 + arm or cross 4.0 + middle plate 2.5 = 9.0 mm. An M3x10 with a washer of thickness t ends (1.0 - t) mm above the top face: flush for t = 1.0, 0.5 mm proud for t = 0.5, 0.5 mm below for t = 1.5. The M3-0 nut is 2.26 mm long (head 1.5, shank 0.76 max), ends 0.19 mm above the plate underside, head 0.05 mm proud to 0.20 mm below the top face. The Onshape model still has the provisional insert, so the 1.35 mm ESC clearance is not re-derived |
-| Onshape model | Part Studio `Insert M3 (provisional)` is not yet replaced by the M3-0 and M2-2.9 nuts (M2 head 1.5 mm proud: check the stack height and the M2x18 tip against the lock nut) |
+| Onshape model | Part Studio `Insert M3 (provisional)` is not yet replaced by the M3-0 and M2-2.9 nuts (M2 head 1.5 mm proud: check the stack height and the M2x20 tip against the lock nut) |
 | Anti-slip pad | the released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev C (founder decision 2026-12-02, 3" length 2026-12-12): 15.5 x 73.1 x 3.0 mm, cut from black silicone sheet, 30 to 40 Shore A, 3M adhesive back, no logo; the 3" pad is 15.5 x 73.1 mm, the 5" pad 15.5 x 93.1 mm. Rev C replaces the compression-moulded rev B (2.0 mm, debossed logo). The export is 15.5 x 77.1 x 2.5 mm (Onshape part `RIDD`), so the model and export are to be updated to rev C. |
 | Drawing in Onshape | gives H8 holes and the old cross/arm tolerance; the rev2.2 specification gives +0.10/0 and the press fit |
 | Counterbore for M2 heads | Ø4.1 on the rev G drawing, about Ø4.3 proposed |
