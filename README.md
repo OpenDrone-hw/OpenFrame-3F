@@ -23,7 +23,7 @@ Incutec prints the TPU parts in black and PCB green.
 | Arms, cross | 4 mm carbon |
 | Camera side plates | 6 mm CNC aluminium |
 | Stack mount | 20 x 20 M2 (self-clinching nuts), 25.5 x 25.5 (Ø2.1 through) |
-| Motor mount | 9 x 9 and 12 x 12, M2 |
+| Motor mount | Four M2 slots for 9 mm and 12 mm bolt circles |
 | Standoffs | 20 mm, M3 female-female, OD 5 |
 | Weight | 80 g measured: carbon, aluminium and hardware, without the TPU parts |
 
