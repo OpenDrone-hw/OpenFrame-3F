@@ -59,7 +59,7 @@ flowchart TB
   SET["OpenFrame-3F set"] --> CF["CNC carbon"]
   SET --> AL["CNC aluminium side plates"]
   SET --> TPU["TPU parts"]
-  SET --> KIT["Hardware bag"]
+  SET --> KIT["Hardware"]
   SET --> PAD["Anti-slip pad"]
 ```
 
@@ -111,19 +111,19 @@ seat; the M2-2.9 nuts have no seat and their head stands 1.5 mm proud of the top
 
 ## Printing the TPU parts
 
-STL per printed part in [`print/rev2.3/`](print/rev2.3/), from the rev2.3 model, plus a Bambu Studio plate for the A1 mini with the kit set. Print in TPU 95A. The VTX and camera mounts fit both frames.
+Print the [rev2.3 set](print/rev2.3/) in TPU 95A. The folder includes individual STLs and a plate for the A1 mini. Both frames share the VTX mounts. Use the camera inserts for the 3″ frame.
 
 ## Hardware bag
 
 See the [stack screws and spacers](https://github.com/OpenDrone-hw/OpenFrame-3F/issues/27) and [fastener specifications](https://github.com/OpenDrone-hw/OpenFrame-3F/issues/28) for the differences between the prototype and production kits.
 
-<img src="images/kit.png" width="860" alt="OpenFrame-3F hardware laid out, render: letters are frame and printed parts, numbers the hardware bag" />
+<img src="images/kit.png" width="860" alt="OpenFrame-3F hardware laid out, render: letters are frame and printed parts, numbers the fasteners and spacers" />
 
-The kit list includes two spares of each screw and lock nut
+The reference build allows two spares of each screw and lock nut
 (49 screws in 7 kinds). Every screw is black-oxide alloy steel, class 12.9.
 Use an M3×6 without the bumper or an M3×8 with it.
 
-| IPN | Item | Nylon patch | In the frame | In the bag | Where |
+| IPN | Item | Nylon patch | Fitted | With spares | Where |
 |---|---|---|---|---|---|
 | `FAS-M3X10-BH-NP` | ISO 7380-1 M3x10 | yes | 5 | 7 | arms + cross, on a washer |
 | `FAS-M3X6-BH-NP` | ISO 7380-1 M3x6 | yes | 14 | 16 | camera side plates, standoff ends, XT30 mount |
@@ -158,7 +158,7 @@ Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind 
 
 ## Fastener fit
 
-The STEP export and kit list differ at the stack screws.
+The STEP export shows shorter stack screws.
 
 | Check | Result |
 |---|---|
