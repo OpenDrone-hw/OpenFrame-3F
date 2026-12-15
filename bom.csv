@@ -20,7 +20,7 @@ VTX-Mount,part,printed,1,PLA,,,,"3D print, TPU",,REBH,air unit mount
 xt30Mount,part,printed,1,,,,,"3D print, TPU",,ROFD,XT30 mount
 Socket button head screw M3x0.5 x 10,hardware,fastener,5,,,ISO 7380-1,M3x9,bought,,,"4 arms + cross into the M3-0 nuts, no washer: M3x9 through 9.0 mm, nominal tip at the top face (Stan 2026-12-14: non-standard length, kept). The model has M3x10 on a washer. Steel class 12.9, black. Nylon patch"
 Socket button head screw M3x0.5 x 6,hardware,fastener,14,,,ISO 7380-1,M3x6,bought,,,"8 camera side plates (the 2 at the bumper are the no-bumper option), 4 standoff ends, 2 xt30Mount into the standoffs. Steel class 12.9, black. Nylon patch"
-Socket button head screw M3x0.5 x 8,hardware,fastener,4,,,ISO 7380-1,M3x8,bought,,,"2 Airtag/Antenna-Mount (TPU), 2 bumper option (through Bumpr). Steel class 12.9, black. No patch"
+Socket button head screw M3x0.5 x 8,hardware,fastener,4,,,ISO 7380-1,M3x8,bought,,,"2 Airtag/Antenna-Mount (TPU), 2 bumper option (through Bumpr). Steel class 12.9, black. Nylon patch (Stan 2026-12-15)"
 Hex socket countersunk head screw M3x0.5 x 8,hardware,fastener,2,,,ISO 10642,M3x8,bought,,,"front standoff bottoms through the middle plate. Steel class 12.9, black. No patch"
 Hex socket head cap screw M2x0.40 x 18,hardware,fastener,4,,,ISO 4762,M2x20,bought,,,"stack through the M2 nuts, nylon lock nut on top. M2x20 since 2026-12-12 (founder: the FC and ESC sat too close at the USB port); the model has M2x18. Steel class 12.9, black. No patch"
 Prevailing torque nut thin M2x0.40,hardware,fastener,4,,,ISO 10511,M2,bought,,,"stack, on top of the grommets. Nylon insert"

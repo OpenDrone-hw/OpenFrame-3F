@@ -143,7 +143,7 @@ The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 |---|---|---|---|---|---|
 | `FAS-M3X9-BH-NP` | ISO 7380-1 M3x9 | yes | 5 | 7 | arms + cross, no washer |
 | `FAS-M3X6-BH-NP` | ISO 7380-1 M3x6 | yes | 14 | 16 | camera side plates, standoff ends, XT30 mount |
-| `FAS-M3X8-BH` | ISO 7380-1 M3x8 | no | 4 | 6 | AirTag/antenna mount, bumper option |
+| `FAS-M3X8-BH-NP` | ISO 7380-1 M3x8 | yes | 4 | 6 | AirTag/antenna mount, bumper option |
 | `FAS-M3X8-CSK` | ISO 10642 M3x8 | no | 2 | 4 | front standoff bottoms |
 | `FAS-M2X20-SHCS` | ISO 4762 M2x20 | no | 4 | 6 | stack |
 | `FAS-M2X10-BH` | M2x10 button head | no | 2 | 4 | camera pivots |
