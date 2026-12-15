@@ -133,27 +133,23 @@ STL per printed part in [`print/rev2.3/`](print/rev2.3/), from the rev2.3 model,
 
 ## Hardware bag
 
-<img src="images/kit.png" width="860" alt="OpenFrame-3F hardware laid out, render: letters are frame and printed parts, numbers the hardware bag" />
-
 One bag per frame: every screw and nut kind of the frame plus 2 spares
 (49 screws in 7 kinds). Every screw is black-oxide alloy steel, class 12.9.
 The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 
 | IPN | Item | Nylon patch | In the frame | In the bag | Where |
 |---|---|---|---|---|---|
-| `FAS-M3X10-BH-NP` | ISO 7380-1 M3x10 | yes | 5 | 7 | arms + cross, on a washer |
+| `FAS-M3X9-BH-NP` | ISO 7380-1 M3x9 | yes | 5 | 7 | arms + cross, no washer |
 | `FAS-M3X6-BH-NP` | ISO 7380-1 M3x6 | yes | 14 | 16 | camera side plates, standoff ends, XT30 mount |
-| `FAS-M3X8-BH` | ISO 7380-1 M3x8 | no | 4 | 6 | AirTag/antenna mount, bumper option |
+| `FAS-M3X8-BH-NP` | ISO 7380-1 M3x8 | yes | 4 | 6 | AirTag/antenna mount, bumper option |
 | `FAS-M3X8-CSK` | ISO 10642 M3x8 | no | 2 | 4 | front standoff bottoms |
 | `FAS-M2X20-SHCS` | ISO 4762 M2x20 | no | 4 | 6 | stack |
 | `FAS-M2X10-BH` | M2x10 button head | no | 2 | 4 | camera pivots |
 | `FAS-M2X5-CSK` | ISO 10642 M2x5 | no | 4 | 6 | air unit |
 | `FAS-NUT-M2-NYL` | ISO 10511 thin nylon lock nut M2 |  | 4 | 6 | stack |
-| `FAS-WSH-M3` | M3 washer |  | 5 | 5 | under arm and cross screws |
-| `GRM-M2-SIL50` | silicone grommet M2 |  | 8 | 8 | stack |
 | `FRM-SO-3-20` | standoff M3 F-F 20 mm OD 5, aluminium |  | 4 | 4 |  |
 
-Motor screws (16 x M2x6) and prop screws (8 of the 10 M2x10 in the assembly) ship with the motors and props and are not frame hardware.
+Motor screws and prop screws ship with the motors and are not frame hardware; the assembly models 8 extra M2x10 in the prop positions only as placeholders. The stack grommets ship with the boards, not in this bag.
 
 Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind `hardware`):
 
@@ -172,6 +168,8 @@ Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind 
 | Grommet M2 |  | M2 | 8 |
 | Washer M3 |  | M3 | 5 |
 
+The kit differs from the model in three places: M3x9 without a washer on the arms and cross (the model has M3x10 on a washer), M2x20 on the stack (the model has M2x18), and no grommets (they ship with the boards).
+
 ## Checks on rev2.2
 
 Run on the STEP export of rev2.2 on 2026-10-24: thread engagement and clearance
@@ -180,7 +178,7 @@ revision (see [`CHANGELOG.md`](CHANGELOG.md)).
 
 | Check | Result |
 |---|---|
-| Screws into nuts | open. The check of 2026-10-24 (M3x10 flush with the insert top, 1.35 mm under the ESC) used the provisional 2.4 mm insert model, not the M3-0 nut (2.26 mm long). See "Open after rev2.2" in [`CHANGELOG.md`](CHANGELOG.md) |
+| Screws into nuts | arm and cross M3x9 without a washer pass bottom plate 2.5 + arm or cross 4.0 + middle plate 2.5 = 9.0 mm: the nominal tip ends at the top face of the middle plate, at the M3-0 nut head (head 0.05 mm proud to 0.20 mm below the top face). The ESC clearance was checked on 2026-10-24 for M3x10 against the provisional 2.4 mm insert model only; check it on the assembled sample |
 | Side plate screws | 3.5 to 4.5 mm of thread |
 | Stack | M2x20 with a thin nylon lock nut (the model has M2x18) |
 | Duplicates | none (the bumper M3x6 / M3x8 pair is the deliberate option) |
