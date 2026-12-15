@@ -50,7 +50,7 @@ The comparison below is with rev2.1 (package rev G).
 | Change from rev2.1 | Detail |
 |---|---|
 | Top plate | holes added for future GPS mounts (GPS cut-out 13.1 x 7.0 mm in the rev2.2 specification) |
-| Camera side plates (Standoff-L/R) | one M3 tap hole 1 mm shallower: the wall was too thin |
+| Camera side plates (Standoff-L/R) | three M3 tap holes per plate (one upper, both lower) 1 mm shallower, 6 to 5 mm: the wall was too thin |
 | Arm and cross screws | ISO 7380-1 M3x10 on an M3 washer. Checked on 2026-10-24 against the provisional 2.4 mm insert model: the tip ended flush with the top of the insert and 1.35 mm under the ESC; an M3x12 would reach 2 mm past the insert and touch the ESC parts. The kit takes M3x9 without a washer since 2026-12-14 (above) |
 | Stack | ISO 4762 M2x18 with an ISO 10511 thin nylon lock nut on top (was a button head M2x22 and a plain hex nut). Uncompressed, the M2x18 tip ends 0.3 mm below the top of the nut; the rubber grommets compress when the stack is tightened, so the model retained this length |
 | Countersunk screws | ISO 10642 M3x8 into the front standoffs |
