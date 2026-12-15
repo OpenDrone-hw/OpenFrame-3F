@@ -1,22 +1,14 @@
 # OpenFrame-3F changelog
 
-Each revision is a named version in the Onshape document OpenDrone-V2,
-workspace 3", exported once to `releases/<rev>/` (STEP per part, drawing PDF,
-`manifest.json` with SHA-256 per file). Onshape is the source for geometry and
-for every count below unless a row says otherwise.
-
-```mermaid
-flowchart LR
-  R1["rev1<br/>2026-07-05<br/>first CNC samples"] --> R2["rev2<br/>2026-10-20<br/>handoff rev F"] --> R3["rev2.1<br/>2026-10-21<br/>handoff rev G"] --> R4["rev2.2<br/>2026-10-24<br/>final CNC and hardware"] --> R5["rev2.3<br/>2026-12-12<br/>TPU as printed"]
-```
+Each export directory includes the source version and SHA-256 checksums in `manifest.json`.
 
 | Rev | Onshape version | Microversion | State of | Used for |
 |---|---|---|---|---|
 | rev1 | `OpenFrame-3F rev1` | `f877e85425d535f6c880527f` | 2026-07-05 17:17 UTC | the first CNC sample frames, cut from these files |
 | rev2 | `OpenFrame-3F rev2` | `10c00d2f68e6027651b1b59e` | 2026-10-20 | handoff package rev F |
-| rev2.1 | `OpenFrame-3F rev3` | `4a06467185d3153716c3c5bf` | 2026-10-21 (version made 2026-10-24) | handoff package rev G, quoted for the first production frame batch (not ordered on 2026-10-24). Not exported: rev2.2 supersedes it |
-| rev2.2 | `standardised and fixed` (branch `3in-fixes`) | `09d82dba2e04b77705035058` | 2026-10-24 10:50 UTC | final CNC carbon, CNC aluminium and bought hardware. [`releases/rev2.2/`](releases/rev2.2) |
-| rev2.3 | `OpenFrame-3F rev2.3` (branch `reviewer units 3in`) | not recorded (browser export) | 2026-12-12 | TPU parts as printed for the reviewer kits. [`releases/rev2.3/`](releases/rev2.3) |
+| rev2.1 | `OpenFrame-3F rev3` | `4a06467185d3153716c3c5bf` | 2026-10-21 (version made 2026-10-24) | handoff package rev G, superseded by rev2.2 before export |
+| rev2.2 | [OpenFrame-3F rev2.2](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/dd9b3795b948f799ff588934/e/706f33d195388d882b65aa32) (`3in-fixes`) | `d3a1ba9f07ca7f5779171cfa` | 2026-10-24 | [machined parts](releases/rev2.2/) |
+| rev2.3 | [OpenFrame-3F rev2.3](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/9c48d04c366c9337691e7d5e/e/706f33d195388d882b65aa32) (`reviewer units 3in`) | Not recorded | 2026-12-12 | [TPU parts](releases/rev2.3/) |
 
 rev1 is the sample revision. rev2.x are the production revisions: rev2 (handoff package rev F), rev2.1 (handoff package rev G; its Onshape version is named `OpenFrame-3F rev3`) and rev2.2, the final CNC parts and hardware. The 5" uses the same numbers, so a frame set has one revision.
 
@@ -35,7 +27,7 @@ keeps the Onshape part names and gives the kit sizes, as does the README.
 
 ## rev2.3
 
-The TPU parts as printed for the reviewer kits (founder, 2026-12-12). Onshape
+TPU parts from Onshape
 version `OpenFrame-3F rev2.3` of the branch `reviewer units 3in`, exported through the
 browser. Geometry compared with rev2.2 (STEP, 2026-12-12): every CNC carbon,
 CNC aluminium and bought part is unchanged.
@@ -49,22 +41,18 @@ CNC aluminium and bought part is unchanged.
 
 ## rev2.2
 
-The final state of every CNC carbon part, both CNC aluminium camera side
-plates and the bought hardware (founder, 2026-10-24). The printed TPU parts
-are preliminary: they fit the DJI O4 Pro only and will change for more video
-systems. Shipped TPU colours are black and PCB green, as in the CAD. The aluminium
-camera side plates are anodised Pantone 7549 C (gold).
-
-Made by the founder as version `standardised and fixed` of the Onshape branch
-`3in-fixes` (from rev2.1). Geometry compared with rev2.1 / handoff package rev G
-(STEP, 2026-10-24): arm, cross, middle plate and bottom plate unchanged.
+The [release manifest](releases/rev2.2/manifest.json) identifies the 24 October export used for the machined parts.
+It replaces the earlier export of the middle plate, both camera side plates and
+the drawing. The rev2.2 camera mount was designed for the DJI O4 Pro.
+The fastener checks describe the October model. See the [hardware bag](README.md#hardware-bag) for kit sizes.
+The comparison below is with rev2.1 (package rev G).
 
 | Change from rev2.1 | Detail |
 |---|---|
 | Top plate | holes added for future GPS mounts (GPS cut-out 13.1 x 7.0 mm in the rev2.2 specification) |
-| Camera side plates (Standoff-L/R) | one M3 tap hole 1 mm shallower: the wall was too thin |
+| Camera side plates (Standoff-L/R) | three M3 tap holes per plate (one upper, both lower) 1 mm shallower, 6 to 5 mm: the wall was too thin |
 | Arm and cross screws | ISO 7380-1 M3x10 on an M3 washer. Checked on 2026-10-24 against the provisional 2.4 mm insert model: the tip ended flush with the top of the insert and 1.35 mm under the ESC; an M3x12 would reach 2 mm past the insert and touch the ESC parts. The kit takes M3x9 without a washer since 2026-12-14 (above) |
-| Stack | ISO 4762 M2x18 with an ISO 10511 thin nylon lock nut on top (was a button head M2x22 and a plain hex nut). Uncompressed, the M2x18 tip ends 0.3 mm below the top of the nut; the rubber grommets compress when the stack is tightened, so the length stays (founder) |
+| Stack | ISO 4762 M2x18 with an ISO 10511 thin nylon lock nut on top (was a button head M2x22 and a plain hex nut). Uncompressed, the M2x18 tip ends 0.3 mm below the top of the nut; the rubber grommets compress when the stack is tightened, so the model retained this length |
 | Countersunk screws | ISO 10642 M3x8 into the front standoffs |
 | Bumper | the two rear bottom side plate holes take an M3x6 without the bumper and an M3x8 with it; both are modelled and both ship |
 | M3 inserts | 7 placed (rev2.1 placed 6 of the 7 holes) |
@@ -76,8 +64,7 @@ Checked on the rev2.2 STEP export (thread engagement and clearance per screw,
 provisional 2.4 mm insert, not the M3-0 nut); side plate screws get 3.5 to 4.5 mm
 of thread; no screw touches a board.
 
-Handoff package rev2.2 (sent to the suppliers 2026-10-25), settled after the
-checks above:
+Dimensions in the rev2.2 machining specification
 
 | Item | Value |
 |---|---|
@@ -135,7 +122,7 @@ Hardware per set, rev2, from the Onshape assembly (7 M3 inserts is the hole coun
 | Soft-mount grommet M2 | | 8 |
 | Standoff, aluminium, 20 mm, OD 5 (part `20mmx4mm`) | | 4 |
 
-Open in the model, rev2:
+Differences in the rev2 model
 
 | Item | State |
 |---|---|
