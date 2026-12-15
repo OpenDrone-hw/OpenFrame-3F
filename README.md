@@ -167,7 +167,7 @@ The October [fit checks](CHANGELOG.md#rev22) refer to the rev2.2 model.
 
 ## Key dimensions
 
-These dimensions follow the rev2.2 machining specification. The [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf) shows earlier hole tolerances and camera plate drill depths.
+These dimensions follow the rev2.2 machining specification; where it differs from the [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf), the specification governs. The drawing shows earlier hole tolerances, camera plate drill depths and Ø3.5 / Ø4.5 press-nut holes; the specification and STEP give Ø4.22 for both.
 Use the [left](releases/rev2.2/step/Standoff-L.step) and [right](releases/rev2.2/step/Standoff-R.step) STEP files. The M3 tap drill depths are 4.61 and 5.0 mm at the top and 5.0 mm at the bottom.
 
 | | |
