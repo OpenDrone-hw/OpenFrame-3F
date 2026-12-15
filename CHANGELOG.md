@@ -8,11 +8,11 @@ Each export directory includes the source version and SHA-256 checksums in `mani
 | rev2 | `OpenFrame-3F rev2` | `10c00d2f68e6027651b1b59e` | 2026-10-20 | handoff package rev F |
 | rev2.1 | `OpenFrame-3F rev3` | `4a06467185d3153716c3c5bf` | 2026-10-21 (version made 2026-10-24) | handoff package rev G, superseded by rev2.2 before export |
 | rev2.2 | [OpenFrame-3F rev2.2](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/dd9b3795b948f799ff588934/e/706f33d195388d882b65aa32) (`3in-fixes`) | `d3a1ba9f07ca7f5779171cfa` | 2026-10-24 | [machined parts](releases/rev2.2/) |
-| rev2.3 | [OpenFrame-3F rev2.3](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/9c48d04c366c9337691e7d5e/e/706f33d195388d882b65aa32) (`reviewer units 3in`) | Not recorded | 2026-12-12 | [TPU for reviewer kits](releases/rev2.3/) |
+| rev2.3 | [OpenFrame-3F rev2.3](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/9c48d04c366c9337691e7d5e/e/706f33d195388d882b65aa32) (`reviewer units 3in`) | Not recorded | 2026-12-12 | [TPU parts](releases/rev2.3/) |
 
 ## rev2.3
 
-The TPU parts as printed for the reviewer kits (founder, 2026-12-12). Onshape
+TPU parts from Onshape
 version `OpenFrame-3F rev2.3` of the branch `reviewer units 3in`, exported through the
 browser. Geometry compared with rev2.2 (STEP, 2026-12-12): every CNC carbon,
 CNC aluminium and bought part is unchanged.

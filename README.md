@@ -35,9 +35,9 @@ Incutec prints the TPU parts in black and PCB green.
 | rev2 | 2026-10-20 | handoff package rev F | [`releases/rev2`](releases/rev2) |
 | rev2.1 | 2026-10-21 | handoff package rev G, not exported | named Onshape version only |
 | rev2.2 | 2026-10-24 | machined parts | [`releases/rev2.2`](releases/rev2.2) |
-| rev2.3 | 2026-12-12 | TPU parts for the reviewer kits | [`releases/rev2.3`](releases/rev2.3) |
+| rev2.3 | 2026-12-12 | TPU parts with the rev2.2 machined geometry | [`releases/rev2.3`](releases/rev2.3) |
 
-Use the [rev2.2 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/dd9b3795b948f799ff588934/e/706f33d195388d882b65aa32) for machined parts and the [rev2.3 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/9c48d04c366c9337691e7d5e/e/706f33d195388d882b65aa32) for the reviewer kit prints.
+Use the [rev2.2 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/dd9b3795b948f799ff588934/e/706f33d195388d882b65aa32) for machined parts and the [rev2.3 Part Studio](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/v/9c48d04c366c9337691e7d5e/e/706f33d195388d882b65aa32) for TPU parts.
 
 See the [changelog](CHANGELOG.md) for design changes. Each export folder includes a manifest with the source version and file checksums.
 
@@ -50,8 +50,7 @@ See the [changelog](CHANGELOG.md) for design changes. Each export folder include
 
 ## What is in a set
 
-These tables follow the rev2.2 assembly. For the reviewer builds, use the
-[rev2.3 prints](#printing-the-tpu-parts). The printed parts use TPU even where the model says PLA.
+These tables follow the rev2.2 assembly. The [rev2.3 prints](#printing-the-tpu-parts) use TPU even where the model says PLA.
 
 ```mermaid
 flowchart TB
@@ -110,9 +109,10 @@ seat; the M2-2.9 nuts have no seat and their head stands 1.5 mm proud of the top
 
 ## Printing the TPU parts
 
-The [A1 mini plate](print/rev2.3/OpenFrame-3F-rev2.3-TPU-A1mini.3mf) holds 10 parts for one reviewer kit, including the double VTX mount.
+The [A1 mini plate](print/rev2.3/OpenFrame-3F-rev2.3-TPU-A1mini.3mf) holds 10 parts for one frame, including the double VTX mount.
 Print in TPU 95A. The [individual STLs](print/rev2.3/) include a single VTX mount as an alternative.
-The camera and VTX mounts fit both frames.
+Both sizes share the VTX files. Use the camera mounts for your frame size.
+If you have the earlier rev1 carbon plates, check the mounting points before printing replacements.
 
 ## Hardware bag
 
