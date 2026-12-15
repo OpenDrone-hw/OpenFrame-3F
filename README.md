@@ -133,8 +133,6 @@ STL per printed part in [`print/rev2.3/`](print/rev2.3/), from the rev2.3 model,
 
 ## Hardware bag
 
-<img src="images/kit.png" width="860" alt="OpenFrame-3F hardware laid out, render: letters are frame and printed parts, numbers the hardware bag" />
-
 One bag per frame: every screw and nut kind of the frame plus 2 spares
 (49 screws in 7 kinds). Every screw is black-oxide alloy steel, class 12.9.
 The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
