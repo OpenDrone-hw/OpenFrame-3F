@@ -21,6 +21,7 @@ Incutec prints the TPU parts in black and PCB green.
 | Props | 3" |
 | Top / middle / bottom plate | 2.0 / 2.5 / 2.5 mm carbon |
 | Arms, cross | 4 mm carbon |
+| Carbon | T700 / epoxy, 3K twill outer layers, matte both faces (rev2.2 machining specification) |
 | Camera side plates | 6 mm CNC aluminium |
 | Stack mount | 20 x 20 M2 (self-clinching nuts), 25.5 x 25.5 (Ø2.1 through) |
 | Motor mount | Four M2 slots for 9 mm and 12 mm bolt circles |
