@@ -154,17 +154,6 @@ Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind 
 
 The kit differs from the model in three places: M3x9 without a washer on the arms and cross (the model has M3x10 on a washer), M2x20 on the stack (the model has M2x18), and no grommets (they ship with the boards).
 
-## Checks on rev2.2
-
-The October [fit checks](CHANGELOG.md#rev22) refer to the rev2.2 model.
-
-| Check | Result |
-|---|---|
-| Screws into nuts | arm and cross M3x9 without a washer pass bottom plate 2.5 + arm or cross 4.0 + middle plate 2.5 = 9.0 mm: the nominal tip ends at the top face of the middle plate, at the M3-0 nut head (head 0.05 mm proud to 0.20 mm below the top face). The ESC clearance was checked on 2026-10-24 for M3x10 against the provisional 2.4 mm insert model only; check it on the assembled sample |
-| Side plate screws | 3.5 to 4.5 mm of thread |
-| Stack | M2x20 with a thin nylon lock nut (the model has M2x18) |
-| Duplicates | none (the bumper M3x6 / M3x8 pair is the deliberate option) |
-
 ## Key dimensions
 
 These dimensions follow the rev2.2 machining specification; where it differs from the [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf), the specification governs. The drawing shows earlier hole tolerances, camera plate drill depths and Ø3.5 / Ø4.5 press-nut holes; the specification and STEP give Ø4.22 for both.
@@ -180,8 +169,7 @@ Use the [left](releases/rev2.2/step/Standoff-L.step) and [right](releases/rev2.2
 
 Chamfers 0.5 mm 45°, outer fillets R1.0 mm, inner fillets R1.05 mm unless the
 drawing says otherwise. The cross-to-arm fit is a press fit with no visible play:
-the mating edges are machined to the CAD (gap 0.025 mm arm to cross, 0.05 mm arm to arm)
-and the production fit is agreed on the samples (spec 4.2). The Onshape drawing
+the mating edges are machined to the CAD (gap 0.025 mm arm to cross, 0.05 mm arm to arm). The Onshape drawing
 gives 0.000-0.100 mm.
 
 ## Licence
