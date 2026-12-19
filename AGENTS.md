@@ -5,8 +5,6 @@ The 3" frame. The design source is the Onshape document in
 the link, the released exports and the parts lists. It follows the Incutec
 mechanical repository template. Use the Onshape skill for any CAD work.
 
-Incutec team agents: read `~/Incutec/AGENTS.md` (or `$INCUTEC_WORKSPACE/AGENTS.md`) first.
-
 | | |
 |---|---|
 | Status | See the `status-*` topic on the repo. Never written here. |
