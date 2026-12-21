@@ -20,10 +20,10 @@ keeps the Onshape part names and gives the kit sizes, as does the README.
 
 | Change from rev2.2 | Detail |
 |---|---|
-| Arm and cross screws | ISO 7380-1 M3x9 without a washer (was M3x10 on an M3 washer). Stan decided on 2026-12-14 to keep M3x9 although 9 mm is a non-standard length. Bottom plate 2.5 + arm or cross 4.0 + middle plate 2.5 = 9.0 mm, so the nominal tip ends at the top face of the middle plate |
-| Stack | ISO 4762 M2x20 with the thin nylon lock nut (was M2x18), founder 2026-12-12: the FC and ESC sat too close at the USB port |
+| Arm and cross screws | ISO 7380-1 M3x9 without a washer (was M3x10 on an M3 washer). M3x9 is a non-standard length. Bottom plate 2.5 + arm or cross 4.0 + middle plate 2.5 = 9.0 mm, so the nominal tip ends at the top face of the middle plate |
+| Stack | ISO 4762 M2x20 with the thin nylon lock nut (was M2x18): the FC and ESC sat too close at the USB port |
 | Grommets | not in the frame hardware bag: they ship with the boards |
-| Nylon patch | on every frame screw except the stack screws (thin nylon lock nuts), the camera pivots and the countersunk screws (Stan, 2026-12-15). Screws with TPU under the head are patched: the button head M3x8 (antenna mount and bumper) gains a patch |
+| Nylon patch | on every frame screw except the stack screws (thin nylon lock nuts), the camera pivots and the countersunk screws. Screws with TPU under the head are patched: the button head M3x8 (antenna mount and bumper) gains a patch |
 
 ## rev2.3
 
@@ -70,14 +70,14 @@ Dimensions in the rev2.2 machining specification
 |---|---|
 | Middle plate nuts | self-clinching, 304 stainless, pressed in by the carbon supplier from the top face. 7 x M3-0: hole Ø4.22, seat Ø6.7 x 1.55, head flush. 4 x M2-2.9: hole Ø4.22, no seat, head 1.5 mm proud (a seat would cut into the Ø2.1 stack holes) |
 | Bolt holes Ø3 | Ø3.00 to 3.10 (+0.10/0), as tight as possible for a standard bolt, never below the bolt diameter (was +0.03/0) |
-| Cross and arms | press fit, no visible play; production fit agreed on the samples |
+| Cross and arms | press fit, no visible play |
 
 Open after rev2.2:
 
 | Item | State |
 |---|---|
 | Onshape model | Part Studio `Insert M3 (provisional)` stands in for the M3-0 and M2-2.9 nuts (M2 head 1.5 mm proud) |
-| Anti-slip pad | the released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev C (founder decision 2026-12-02, 3" length 2026-12-12): 15.5 x 73.1 x 3.0 mm, cut from black silicone sheet, 30 to 40 Shore A, 3M adhesive back, no logo; the 3" pad is 15.5 x 73.1 mm, the 5" pad 15.5 x 93.1 mm. Rev C replaces the compression-moulded rev B (2.0 mm, debossed logo). The export is 15.5 x 77.1 x 2.5 mm (Onshape part `RIDD`), so the model and export are to be updated to rev C. |
+| Anti-slip pad | the released pad export (`releases/rev2.2/step/anti-slip-pad.step`) predates the current pad, rev C: 15.5 x 73.1 x 3.0 mm, cut from black silicone sheet, 30 to 40 Shore A, 3M adhesive back, no logo; the 3" pad is 15.5 x 73.1 mm, the 5" pad 15.5 x 93.1 mm. Rev C replaces the compression-moulded rev B (2.0 mm, debossed logo). The export is 15.5 x 77.1 x 2.5 mm (Onshape part `RIDD`), so the model and export are to be updated to rev C. |
 | Drawing in Onshape | gives H8 holes and the old cross/arm tolerance; the rev2.2 specification gives +0.10/0 and the press fit |
 | Counterbore for M2 heads | Ø4.1 on the rev G drawing, about Ø4.3 proposed |
 | Insert | settled: M3-0 and M2-2.9 self-clinching nuts, 304 stainless (see above); the model uses the provisional PEM KFS2-M3 values |
