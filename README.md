@@ -1,6 +1,6 @@
 # OpenFrame-3F
 
-OpenDrone's 3" carbon fibre frame for freestyle flying. [See the 5" frame](https://github.com/OpenDrone-hw/OpenFrame-5F).
+OpenFrame 3F is OpenDrone's 3" carbon fibre frame for freestyle flying. [See the OpenFrame 5F](https://github.com/OpenDrone-hw/OpenFrame-5F).
 
 | Assembled | Exploded |
 |:---:|:---:|
