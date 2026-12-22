@@ -11,7 +11,6 @@ OpenFrame 3F is OpenDrone's 3" carbon fibre frame for freestyle flying. [See the
 [CNC parts](releases/rev2.2/step/), [TPU prints](print/rev2.3/), [A1 mini plate](print/rev2.3/OpenFrame-3F-rev2.3-TPU-A1mini.3mf)
 
 The aluminium camera side plates are anodised gold (Pantone 7549 C).
-Incutec prints the TPU parts in black and PCB green.
 
 ## At a glance
 
@@ -59,7 +58,7 @@ flowchart TB
   SET --> AL["CNC aluminium side plates"]
   SET --> TPU["TPU parts"]
   SET --> KIT["Hardware"]
-  SET --> PAD["Anti-slip pad"]
+  SET --> PAD["2 anti-slip pads"]
 ```
 
 **CNC carbon**
@@ -85,9 +84,9 @@ flowchart TB
 |---|---|---|---|
 | Standoff M3 F-F 20 OD5 | standoff | 4 |  |
 
-**Anti-slip pad**
+**Anti-slip pads**
 
-Use a 73.1 x 15.5 x 3.0 mm strip of black silicone, 30 to 40 Shore A, with 3M adhesive backing (rev C). The [rev2.2 pad](releases/rev2.2/step/anti-slip-pad.step) measures 77.1 x 15.5 x 2.5 mm.
+Two per frame, each a 73.1 x 15.5 x 3.0 mm strip of black silicone, 30 to 40 Shore A, with 3M adhesive backing (rev C). The [rev2.2 pad](releases/rev2.2/step/anti-slip-pad.step) measures 77.1 x 15.5 x 2.5 mm.
 
 **3D printed TPU**
 
@@ -135,23 +134,7 @@ The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 
 Motor screws and prop screws ship with the motors and are not frame hardware; the assembly models 8 extra M2x10 in the prop positions only as placeholders. The stack grommets ship with the boards, not in this bag.
 
-Hardware per set as counted in the Onshape assembly ([`bom.csv`](bom.csv), kind `hardware`):
-
-| Item | Standard | Size | Qty |
-|---|---|---|---|
-| Socket button head screw M3x0.5 x 10 | ISO 7380-1 | M3x10 | 5 |
-| Socket button head screw M3x0.5 x 6 | ISO 7380-1 | M3x6 | 14 |
-| Socket button head screw M3x0.5 x 8 | ISO 7380-1 | M3x8 | 4 |
-| Hex socket countersunk head screw M3x0.5 x 8 | ISO 10642 | M3x8 | 2 |
-| Hex socket head cap screw M2x0.40 x 18 | ISO 4762 | M2x18 | 4 |
-| Prevailing torque nut thin M2x0.40 | ISO 10511 | M2 | 4 |
-| Socket button head screw M2x0.4 x 10 | ISO 7380 (Onshape library; ISO 7380-1 starts at M3) | M2x10 | 10 |
-| Hex socket countersunk head screw M2x0.4 x 5 | ISO 10642 | M2x5 | 4 |
-| m2 pressnut | self-clinching nut M2-2.9, 304 stainless | M2 | 4 |
-| m3 pressnut | self-clinching nut M3-0, 304 stainless | M3 | 7 |
-| Grommet M2 |  | M2 | 8 |
-| Washer M3 |  | M3 | 5 |
-
+[`bom.csv`](bom.csv) counts the hardware in the Onshape assembly.
 The kit differs from the model in three places: M3x9 without a washer on the arms and cross (the model has M3x10 on a washer), M2x20 on the stack (the model has M2x18), and no grommets (they ship with the boards).
 
 ## Key dimensions
