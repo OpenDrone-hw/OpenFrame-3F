@@ -24,7 +24,7 @@ Socket button head screw M3x0.5 x 8,hardware,fastener,4,,,ISO 7380-1,M3x8,bought
 Hex socket countersunk head screw M3x0.5 x 8,hardware,fastener,2,,,ISO 10642,M3x8,bought,,,"front standoff bottoms through the middle plate. Steel class 12.9, black. No patch"
 Hex socket head cap screw M2x0.40 x 18,hardware,fastener,4,,,ISO 4762,M2x20,bought,,,"stack through the M2 nuts, nylon lock nut on top. M2x20, because the FC and ESC sat too close at the USB port with M2x18; the model has M2x18. Steel class 12.9, black. No patch"
 Prevailing torque nut thin M2x0.40,hardware,fastener,4,,,ISO 10511,M2,bought,,,"stack, on top of the grommets. Nylon insert"
-Socket button head screw M2x0.4 x 10,hardware,fastener,10,,,ISO 7380 (Onshape library; ISO 7380-1 starts at M3),M2x10,bought,,,"2 camera pivots (Cam-Mount-L/R); the other 8 are prop screws mated to the props, not frame hardware. Steel class 12.9, black. No patch"
+Socket button head screw M2x0.4 x 10,hardware,fastener,10,,,ISO 7380 (Onshape library; ISO 7380-1 starts at M3),M2x10,bought,,,"2 at the camera (Cam-Mount-L/R), where a frame takes 4, 2 per side; the other 8 are prop screws mated to the props, not frame hardware. Steel class 12.9, black. No patch"
 Hex socket countersunk head screw M2x0.4 x 5,hardware,fastener,4,,,ISO 10642,M2x5,bought,,,"air unit into VTX-Mount (TPU). Steel class 12.9, black. No patch"
 m2 pressnut,hardware,insert,4,Stainless steel 304,,,M2-2.9,bought,,,"self-clinching nut M2-2.9, middle plate, no seat, head 1.5 mm proud, pressed in by the carbon supplier"
 m3 pressnut,hardware,insert,7,Stainless steel 304,,,M3-0,bought,,,"self-clinching nut M3-0, middle plate, flush in a Ø6.7 x 1.55 seat, pressed in by the carbon supplier"

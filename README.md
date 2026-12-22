@@ -117,7 +117,7 @@ If you have the earlier rev1 carbon plates, check the mounting points before pri
 ## Hardware bag
 
 One bag per frame: every screw and nut kind of the frame plus 2 spares
-(49 screws in 7 kinds). Every screw is black-oxide alloy steel, class 12.9.
+(51 screws in 7 kinds). Every screw is black-oxide alloy steel, class 12.9.
 The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 
 | IPN | Item | Nylon patch | In the frame | In the bag | Where |
@@ -127,7 +127,7 @@ The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 | `FAS-M3X8-BH-NP` | ISO 7380-1 M3x8 | yes | 4 | 6 | AirTag/antenna mount, bumper option |
 | `FAS-M3X8-CSK` | ISO 10642 M3x8 | no | 2 | 4 | front standoff bottoms |
 | `FAS-M2X20-SHCS` | ISO 4762 M2x20 | no | 4 | 6 | stack |
-| `FAS-M2X10-BH` | M2x10 button head | no | 2 | 4 | camera pivots |
+| `FAS-M2X10-BH` | M2x10 button head | no | 4 | 6 | camera, 2 per side |
 | `FAS-M2X5-CSK` | ISO 10642 M2x5 | no | 4 | 6 | air unit |
 | `FAS-NUT-M2-NYL` | ISO 10511 thin nylon lock nut M2 |  | 4 | 6 | stack |
 | `FRM-SO-3-20` | standoff M3 F-F 20 mm OD 5, aluminium |  | 4 | 4 |  |
