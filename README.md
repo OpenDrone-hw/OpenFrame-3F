@@ -168,7 +168,7 @@ Use the [left](releases/rev2.2/step/Standoff-L.step) and [right](releases/rev2.2
 | Bolt-head counterbore, bottom plate | Ø4.1 (M2 button head) |
 
 Chamfers 0.5 mm 45°, outer fillets R1.0 mm, inner fillets R1.05 mm unless the
-drawing says otherwise. The cross-to-arm fit is a press fit with no visible play:
+drawing says otherwise. The cross-to-arm fit is a snug sliding fit with no visible play:
 the mating edges are machined to the CAD (gap 0.025 mm arm to cross, 0.05 mm arm to arm). The Onshape drawing
 gives 0.000-0.100 mm.
 
