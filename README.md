@@ -112,6 +112,14 @@ seat; the M2-2.9 nuts have no seat and their head stands 1.5 mm proud of the top
 The [A1 mini plate](print/rev2.3/OpenFrame-3F-rev2.3-TPU-A1mini.3mf) holds 10 parts for one frame, including the double VTX mount.
 Print in TPU 95A. The [individual STLs](print/rev2.3/) include a single VTX mount as an alternative.
 Both sizes share the VTX files. Use the camera mounts for your frame size.
+
+Three parts of the rev2.3 set and of its plate need the [rev2.2 file](print/rev2.2/) instead:
+
+| Part | Fault in rev2.3 | Print |
+|---|---|---|
+| Bumpr | holes 1 mm too close together ([#39](https://github.com/OpenDrone-hw/OpenFrame-3F/issues/39)) | [Bumpr.stl](print/rev2.2/Bumpr.stl), with an M3 washer under each screw: its holes are 4.8 mm |
+| Cam-Mount-L, Cam-Mount-R | fit the DJI O3 camera, not the O4 Pro ([#48](https://github.com/OpenDrone-hw/OpenFrame-3F/issues/48)) | for the O4 Pro: [Cam-Mount-L.stl](print/rev2.2/Cam-Mount-L.stl), [Cam-Mount-R.stl](print/rev2.2/Cam-Mount-R.stl) |
+
 If you have the earlier rev1 carbon plates, check the mounting points before printing replacements.
 
 ## Hardware bag
