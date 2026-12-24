@@ -20,7 +20,7 @@ The aluminium camera side plates are anodised gold (Pantone 7549 C).
 | Props | 3" |
 | Top / middle / bottom plate | 2.0 / 2.5 / 2.5 mm carbon |
 | Arms, cross | 4 mm carbon |
-| Carbon | T700 / epoxy, 3K twill outer layers, matte both faces (rev2.2 machining specification) |
+| Carbon | T700 / epoxy, 3K twill outer layers, matte both faces |
 | Camera side plates | 6 mm CNC aluminium |
 | Stack mount | 20 x 20 M2 (self-clinching nuts), 25.5 x 25.5 (Ø2.1 through) |
 | Motor mount | Four M2 slots for 9 mm and 12 mm bolt circles |
@@ -147,16 +147,21 @@ The kit differs from the model in three places: M3x9 without a washer on the arm
 
 ## Key dimensions
 
-These dimensions follow the rev2.2 machining specification; where it differs from the [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf), the specification governs. The drawing shows earlier hole tolerances, camera plate drill depths and Ø3.5 / Ø4.5 press-nut holes; the specification and STEP give Ø4.22 for both.
+Make the parts from the [STEP files](releases/rev2.2/step/) and this table. Where the [Onshape drawing](releases/rev2.2/drawings/Drawing-1.pdf) differs, ignore the drawing: it shows earlier hole tolerances, camera plate drill depths and Ø3.5 / Ø4.5 press-nut holes, which are Ø4.22 now.
 Use the [left](releases/rev2.2/step/Standoff-L.step) and [right](releases/rev2.2/step/Standoff-R.step) STEP files. The M3 tap drill depths are 4.61 and 5.0 mm at the top and 5.0 mm at the bottom.
 
 | | |
 |---|---|
-| M3 bolt holes | Ø3.00 to 3.10 (+0.10/0): as tight as possible for a standard bolt, never below the bolt diameter. The Onshape drawing says H8 (3.000-3.010) |
+| Carbon thickness | 2.0 and 2.5 mm: ±0.10 mm, 4 mm: ±0.15 mm. Cut the arms and the cross of one frame from the same sheet, at most 0.05 mm apart |
+| M3 bolt holes | Ø3.00 to 3.10 (+0.10/0): as tight as possible for a standard bolt, never below the bolt diameter. The STEP has the lower limit: aim for Ø3.05. The Onshape drawing says H8 (3.000-3.010) |
 | M2 bolt holes | Ø2.1 |
-| Nut holes, middle plate | M3-0: Ø4.22 +0.08/0, seat Ø6.7 +0.10/0 x 1.55 +0.05/0 deep, head flush. M2-2.9: Ø4.22 +0.08/0, no seat, head 1.5 mm proud. Pressed in from the top face (the side without the countersinks) |
+| Nut holes, middle plate | M3-0: Ø4.22 +0.08/0, seat Ø6.7 +0.10/0 x 1.55 +0.05/0 deep, head flush. M2-2.9: Ø4.22 +0.08/0, no seat, head 1.5 mm proud. Pressed in from the top face (the side without the countersinks). No nut turns at 1.2 Nm (M3) or 0.45 Nm (M2) |
 | Countersinks, middle plate | Ø3 + 1.8 mm 45° (M3 countersunk) |
 | Bolt-head counterbore, bottom plate | Ø4.1 (M2 button head) |
+| Hole positions | bolt holes ±0.05 mm to each other within a part, ±0.10 mm to the outline |
+| Other holes and slots | +0.10/0 mm, position ±0.10 mm |
+| Camera side plates | 6061-T651, type II anodised, 8 to 15 µm. Dimensions apply after anodising. Four M3-6H threads per plate, tap drill Ø2.5, cut before anodising |
+| Anything else | ISO 2768-m |
 
 Chamfers 0.5 mm 45°, outer fillets R1.0 mm, inner fillets R1.05 mm unless the
 drawing says otherwise. The cross-to-arm fit is a snug sliding fit with no visible play:
