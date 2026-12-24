@@ -64,7 +64,7 @@ Checked on the rev2.2 STEP export (thread engagement and clearance per screw,
 provisional 2.4 mm insert, not the M3-0 nut); side plate screws get 3.5 to 4.5 mm
 of thread; no screw touches a board.
 
-Dimensions in the rev2.2 machining specification
+Dimensions of the rev2.2 machined parts
 
 | Item | Value |
 |---|---|
