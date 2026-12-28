@@ -32,8 +32,8 @@ The aluminium camera side plates are anodised gold (Pantone 7549 C).
 | Rev | Date | Used for | Files |
 |---|---|---|---|
 | rev1 | 2026-07-05 | first CNC samples | [`releases/rev1`](releases/rev1) |
-| rev2 | 2026-10-20 | handoff package rev F | [`releases/rev2`](releases/rev2) |
-| rev2.1 | 2026-10-21 | handoff package rev G, not exported | named Onshape version only |
+| rev2 | 2026-10-20 | production parts | [`releases/rev2`](releases/rev2) |
+| rev2.1 | 2026-10-21 | production parts, not exported | named Onshape version only |
 | rev2.2 | 2026-10-24 | machined parts | [`releases/rev2.2`](releases/rev2.2) |
 | rev2.3 | 2026-12-12 | TPU parts with the rev2.2 machined geometry | [`releases/rev2.3`](releases/rev2.3) |
 
@@ -46,11 +46,10 @@ See the [changelog](CHANGELOG.md) for design changes. Each export folder include
 | Editable workspace | [OpenDrone-V2, 3"](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/w/0fcddf153f58a0417231386c) |
 | Link file | [`cad/onshape.json`](cad/onshape.json): document, workspace, element and part ids |
 | Bill of materials | [`bom.csv`](bom.csv): assembly counts and kit sizes |
-| Standard | Incutec mechanical repository template |
 
 ## What is in a set
 
-These tables follow the rev2.2 assembly. The [rev2.3 prints](#printing-the-tpu-parts) use TPU even where the model says PLA.
+[`bom.csv`](bom.csv) lists every part with quantity and thickness, after the rev2.2 assembly. The [rev2.3 prints](#printing-the-tpu-parts) use TPU even where the model says PLA.
 
 ```mermaid
 flowchart TB
@@ -61,47 +60,9 @@ flowchart TB
   SET --> PAD["2 anti-slip pads"]
 ```
 
-**CNC carbon**
-
-| Part | Type | Qty | Thickness |
-|---|---|---|---|
-| Arm | arm | 4 | 4 mm |
-| Base-Bot | plate | 1 | 2.5 mm |
-| Base-Top | plate | 1 | 2.5 mm |
-| Cross | cross | 1 | 4 mm |
-| Top | plate | 1 | 2 mm |
-
-**CNC aluminium**
-
-| Part | Type | Qty | Thickness |
-|---|---|---|---|
-| Standoff-L | camera side plate | 1 | 6 mm |
-| Standoff-R | camera side plate | 1 | 6 mm |
-
-**Bought**
-
-| Part | Type | Qty | Thickness |
-|---|---|---|---|
-| Standoff M3 F-F 20 OD5 | standoff | 4 |  |
-
 **Anti-slip pads**
 
-Two per frame, each a 73.1 x 15.5 x 3.0 mm strip of black silicone, 30 to 40 Shore A, with 3M adhesive backing (rev C). The [rev2.2 pad](releases/rev2.2/step/anti-slip-pad.step) measures 77.1 x 15.5 x 2.5 mm.
-
-**3D printed TPU**
-
-| Part | Type | Qty | Thickness |
-|---|---|---|---|
-| Airtag/Antenna-Mount | mount | 1 |  |
-| bootFL | arm boot | 1 |  |
-| bootFR | arm boot | 1 |  |
-| bootRL | arm boot | 1 |  |
-| bootRR | arm boot | 1 |  |
-| Bumpr | bumper | 1 |  |
-| Cam-Mount-L | camera soft mount | 1 |  |
-| Cam-Mount-R | camera soft mount | 1 |  |
-| VTX-Mount | air unit mount | 1 |  |
-| xt30Mount | XT30 mount | 1 |  |
+Two per frame, each a 73.1 x 15.5 x 3.0 mm strip of black silicone, 30 to 40 Shore A, with 3M adhesive backing. The [rev2.2 pad](releases/rev2.2/step/anti-slip-pad.step) measures 77.1 x 15.5 x 2.5 mm.
 
 Self-clinching nuts (304 stainless, 7 x M3-0 + 4 x M2-2.9) are pressed into the
 middle plate by the carbon supplier. The M3-0 nuts sit flush in a Ø6.7 x 1.55
@@ -128,17 +89,17 @@ One bag per frame: every screw and nut kind of the frame plus 2 spares
 (51 screws in 7 kinds). Every screw is black-oxide alloy steel, class 12.9.
 The bumper holes get an M3x6 without the bumper and an M3x8 with it; both ship.
 
-| IPN | Item | Nylon patch | In the frame | In the bag | Where |
-|---|---|---|---|---|---|
-| `FAS-M3X9-BH-NP` | ISO 7380-1 M3x9 | yes | 5 | 7 | arms + cross, no washer |
-| `FAS-M3X6-BH-NP` | ISO 7380-1 M3x6 | yes | 14 | 16 | camera side plates, standoff ends, XT30 mount |
-| `FAS-M3X8-BH-NP` | ISO 7380-1 M3x8 | yes | 4 | 6 | AirTag/antenna mount, bumper option |
-| `FAS-M3X8-CSK` | ISO 10642 M3x8 | no | 2 | 4 | front standoff bottoms |
-| `FAS-M2X20-SHCS` | ISO 4762 M2x20 | no | 4 | 6 | stack |
-| `FAS-M2X10-BH` | M2x10 button head | no | 4 | 6 | camera, 2 per side |
-| `FAS-M2X5-CSK` | ISO 10642 M2x5 | no | 4 | 6 | air unit |
-| `FAS-NUT-M2-NYL` | ISO 10511 thin nylon lock nut M2 |  | 4 | 6 | stack |
-| `FRM-SO-3-20` | standoff M3 F-F 20 mm OD 5, aluminium |  | 4 | 4 |  |
+| Item | Nylon patch | In the frame | In the bag | Where |
+|---|---|---|---|---|
+| ISO 7380-1 M3x9 | yes | 5 | 7 | arms + cross, no washer |
+| ISO 7380-1 M3x6 | yes | 14 | 16 | camera side plates, standoff ends, XT30 mount |
+| ISO 7380-1 M3x8 | yes | 4 | 6 | AirTag/antenna mount, bumper option |
+| ISO 10642 M3x8 | no | 2 | 4 | front standoff bottoms |
+| ISO 4762 M2x20 | no | 4 | 6 | stack |
+| M2x10 button head | no | 4 | 6 | camera, 2 per side |
+| ISO 10642 M2x5 | no | 4 | 6 | air unit |
+| ISO 10511 thin nylon lock nut M2 |  | 4 | 6 | stack |
+| standoff M3 F-F 20 mm OD 5, aluminium |  | 4 | 4 |  |
 
 Motor screws and prop screws ship with the motors and are not frame hardware; the assembly models 8 extra M2x10 in the prop positions only as placeholders. The stack grommets ship with the boards, not in this bag.
 
