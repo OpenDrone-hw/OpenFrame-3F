@@ -49,7 +49,7 @@ See the [changelog](CHANGELOG.md) for design changes. Each export folder include
 
 ## What is in a set
 
-[`bom.csv`](bom.csv) lists every part with quantity and thickness, after the rev2.2 assembly. The [rev2.3 prints](#printing-the-tpu-parts) use TPU even where the model says PLA.
+[`bom.csv`](bom.csv) lists every part with its quantity, and the thickness of the cut parts, after the rev2.2 assembly. The [rev2.3 prints](#printing-the-tpu-parts) use TPU even where the model says PLA.
 
 ```mermaid
 flowchart TB
