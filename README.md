@@ -74,7 +74,7 @@ The [A1 mini plate](print/rev2.3/OpenFrame-3F-rev2.3-TPU-A1mini.3mf) holds 10 pa
 Print in TPU 95A. The [individual STLs](print/rev2.3/) include a single VTX mount as an alternative.
 Both sizes share the VTX files. Use the camera mounts for your frame size.
 
-For these three parts print the [rev2.2 file](print/rev2.2/):
+For these three parts print the [rev2.2 file](print/rev2.2/) instead of the one on the plate:
 
 | Part | Print |
 |---|---|
