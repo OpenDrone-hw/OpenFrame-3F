@@ -19,7 +19,7 @@ keeps the Onshape part names and gives the kit sizes, as does the README.
 | Change from rev2.2 | Detail |
 |---|---|
 | Arm and cross screws | ISO 7380-1 M3x9 without a washer (was M3x10 on an M3 washer). M3x9 is a non-standard length. Bottom plate 2.5 + arm or cross 4.0 + middle plate 2.5 = 9.0 mm, so the nominal tip ends at the top face of the middle plate |
-| Stack | ISO 4762 M2x20 with the thin nylon lock nut (was M2x18): the FC and ESC sat too close at the USB port |
+| Stack | ISO 4762 M2x20 with the thin nylon lock nut (was M2x18) |
 | Grommets | not in the frame hardware bag: they ship with the boards |
 | Nylon patch | on every frame screw except the stack screws (thin nylon lock nuts), the camera pivots and the countersunk screws. Screws with TPU under the head are patched: the button head M3x8 (antenna mount and bumper) gains a patch |
 
